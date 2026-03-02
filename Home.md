@@ -4,29 +4,71 @@
 
 ## 学习笔记
 
-- [opik-bloom-integration](./learns/opik-bloom-integration)
-- [bloom-behavioral-evaluation](./learns/bloom-behavioral-evaluation)
-- [llm-abstraction-comparison](./learns/llm-abstraction-comparison)
-- [llm-call-return-encapsulation](./learns/llm-call-return-encapsulation)
-- [llm-framework-comparison](./learns/llm-framework-comparison)
-- [kimi-cli-architecture](./learns/kimi-cli-architecture)
-- [republic-anchor-mechanism](./learns/republic-anchor-mechanism)
-- [state-snapshot-concurrency](./learns/state-snapshot-concurrency)
-- [context-management-dual-mode](./learns/context-management-dual-mode)
-- [context-transformation-comparison](./learns/context-transformation-comparison)
-- [session-history-management](./learns/session-history-management)
-- [structured-errors-retry](./learns/structured-errors-retry)
-- [middleware-callback-system](./learns/middleware-callback-system)
-- [emotion-system-design](./learns/emotion-system-design)
-- [layered-motion-system](./learns/layered-motion-system)
-- [async-streaming-first-class](./learns/async-streaming-first-class)
-- [realtime-voice-agentscope](./learns/realtime-voice-agentscope)
-- [streaming-comparison](./learns/streaming-comparison)
-- [streaming-tool-assembly](./learns/streaming-tool-assembly)
-- [websocket-streaming-support](./learns/websocket-streaming-support)
-- [typed-message-parts-pydantic-ai](./learns/typed-message-parts-pydantic-ai)
-- [openai-websocket-comparison](./learns/openai-websocket-comparison)
-- [agentscope-realtime-vs-kosong](./learns/agentscope-realtime-vs-kosong)
+
+### evaluation
+
+- [opik-bloom-integration](./learns/evaluation/opik-bloom-integration)
+
+#### seed-driven-evaluation
+
+- [bloom-behavioral-evaluation](./learns/evaluation/seed-driven-evaluation/bloom-behavioral-evaluation)
+
+### harness
+
+
+#### abstractions
+
+- [llm-abstraction-comparison](./learns/harness/abstractions/llm-abstraction-comparison)
+- [llm-call-return-encapsulation](./learns/harness/abstractions/llm-call-return-encapsulation)
+- [llm-framework-comparison](./learns/harness/abstractions/llm-framework-comparison)
+
+#### architecture
+
+- [kimi-cli-architecture](./learns/harness/architecture/kimi-cli-architecture)
+- [republic-anchor-mechanism](./learns/harness/architecture/republic-anchor-mechanism)
+
+#### concurrency
+
+- [state-snapshot-concurrency](./learns/harness/concurrency/state-snapshot-concurrency)
+
+#### context-management
+
+- [context-management-dual-mode](./learns/harness/context-management/context-management-dual-mode)
+- [context-transformation-comparison](./learns/harness/context-management/context-transformation-comparison)
+- [session-history-management](./learns/harness/context-management/session-history-management)
+
+#### error-handling
+
+- [structured-errors-retry](./learns/harness/error-handling/structured-errors-retry)
+
+#### middleware
+
+- [middleware-callback-system](./learns/harness/middleware/middleware-callback-system)
+
+#### robotics
+
+- [emotion-system-design](./learns/harness/robotics/emotion-system-design)
+- [layered-motion-system](./learns/harness/robotics/layered-motion-system)
+
+#### streaming
+
+- [async-streaming-first-class](./learns/harness/streaming/async-streaming-first-class)
+- [realtime-voice-agentscope](./learns/harness/streaming/realtime-voice-agentscope)
+- [streaming-comparison](./learns/harness/streaming/streaming-comparison)
+- [streaming-tool-assembly](./learns/harness/streaming/streaming-tool-assembly)
+- [websocket-streaming-support](./learns/harness/streaming/websocket-streaming-support)
+
+#### type-safety
+
+- [typed-message-parts-pydantic-ai](./learns/harness/type-safety/typed-message-parts-pydantic-ai)
+
+#### websocket
+
+- [openai-websocket-comparison](./learns/harness/websocket/openai-websocket-comparison)
+
+### streaming
+
+- [agentscope-realtime-vs-kosong](./learns/streaming/agentscope-realtime-vs-kosong)
 
 ## 最佳实践
 
@@ -35,4 +77,4 @@
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
 
 ---
-*最后同步：2026-03-02 11:48:25 UTC*
+*最后同步：2026-03-02 11:57:10 UTC*
