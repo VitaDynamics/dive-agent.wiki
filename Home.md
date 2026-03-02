@@ -72,11 +72,8 @@
 
 ## 学习笔记
 
-- [README](./learns/README)
-- [README](./learns/README)
 - [opik-bloom-integration](./learns/opik-bloom-integration) [#evaluation](./tags/evaluation) [#observability](./tags/observability) [#security](./tags/security) [#opik](./tags/opik) [#bloom](./tags/bloom) [#red-teaming](./tags/red-teaming)
 - [bloom-behavioral-evaluation](./learns/bloom-behavioral-evaluation) [#evaluation](./tags/evaluation) [#bloom](./tags/bloom) [#behavioral-evaluation](./tags/behavioral-evaluation) [#seed-driven](./tags/seed-driven) [#reproducibility](./tags/reproducibility) [#agent-harness](./tags/agent-harness) [#safety](./tags/safety)
-- [README](./learns/README)
 - [llm-abstraction-comparison](./learns/llm-abstraction-comparison) [#abstraction](./tags/abstraction) [#comparison](./tags/comparison) [#architecture](./tags/architecture) [#kosong](./tags/kosong) [#pi-mono](./tags/pi-mono) [#republic](./tags/republic) [#litai](./tags/litai) [#pydantic-ai](./tags/pydantic-ai) [#langchain](./tags/langchain)
 - [llm-call-return-encapsulation](./learns/llm-call-return-encapsulation) [#abstraction](./tags/abstraction) [#sdk](./tags/sdk) [#encapsulation](./tags/encapsulation) [#litai](./tags/litai) [#republic](./tags/republic) [#pydantic-ai](./tags/pydantic-ai) [#kosong](./tags/kosong)
 - [llm-framework-comparison](./learns/llm-framework-comparison) [#abstraction](./tags/abstraction) [#agent](./tags/agent) [#comparison](./tags/comparison) [#litai](./tags/litai) [#pydantic-ai](./tags/pydantic-ai) [#republic](./tags/republic) [#kimi-cli](./tags/kimi-cli)
@@ -98,14 +95,12 @@
 - [typed-message-parts-pydantic-ai](./learns/typed-message-parts-pydantic-ai) [#type-safety](./tags/type-safety) [#message-parts](./tags/message-parts) [#pydantic-ai](./tags/pydantic-ai) [#discriminator](./tags/discriminator)
 - [openai-websocket-comparison](./learns/openai-websocket-comparison) [#websocket](./tags/websocket) [#openai](./tags/openai) [#comparison](./tags/comparison) [#streaming](./tags/streaming)
 - [agentscope-realtime-vs-kosong](./learns/agentscope-realtime-vs-kosong) [#streaming](./tags/streaming) [#realtime](./tags/realtime) [#kosong](./tags/kosong) [#agentscope](./tags/agentscope) [#kimi-cli](./tags/kimi-cli) [#comparison](./tags/comparison) [#architecture](./tags/architecture)
-- [README](./learns/README)
 
 ## 最佳实践
 
-- [README](./best-choices/README)
 - [emotion-motion-system-design](./best-choices/emotion-motion-system-design) [#robotics](./tags/robotics) [#emotion](./tags/emotion) [#animation](./tags/animation) [#best-practice](./tags/best-practice) [#embodied-ai](./tags/embodied-ai)
 - [llm-error-handling-design](./best-choices/llm-error-handling-design) [#error-handling](./tags/error-handling) [#retry](./tags/retry) [#best-practice](./tags/best-practice) [#resilience](./tags/resilience) [#pydantic-ai](./tags/pydantic-ai) [#langchain](./tags/langchain) [#pi-mono](./tags/pi-mono) [#kosong](./tags/kosong) [#republic](./tags/republic)
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design) [#streaming](./tags/streaming) [#best-practice](./tags/best-practice) [#pattern](./tags/pattern) [#kosong](./tags/kosong) [#pydantic-ai](./tags/pydantic-ai)
 
 ---
-*最后同步：2026-03-02 11:39:21 UTC*
+*最后同步：2026-03-02 11:44:28 UTC*
