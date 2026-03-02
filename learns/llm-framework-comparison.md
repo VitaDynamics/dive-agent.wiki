@@ -1,3 +1,7 @@
+---
+tags: abstraction, agent, comparison, litai, pydantic-ai, republic, kimi-cli
+---
+
 # LLM Agent 框架对比分析
 
 > **Related topics**: [[republic-architecture]], [[pydantic-ai-patterns]], [[litai-design]], [[kimi-cli-structure]]

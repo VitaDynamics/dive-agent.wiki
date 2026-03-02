@@ -1,3 +1,7 @@
+---
+tags: middleware, callback, observability, langchain, pydantic-ai
+---
+
 # LLM 抽象层中的 Middleware/Callback 系统设计
 
 > **相关主题**: [[error-handling-retries]], [[streaming-patterns]], [[observability-telemetry]]

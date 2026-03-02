@@ -1,3 +1,7 @@
+---
+tags: concurrency, state-snapshot, kosong, republic, pydantic-ai
+---
+
 # 状态快照模式与双模并发设计
 
 > **Related topics**: [[error-handling-retries]], [[tool-call-streaming]], [[callback-middleware]]

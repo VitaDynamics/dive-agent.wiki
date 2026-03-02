@@ -1,3 +1,7 @@
+---
+tags: websocket, openai, comparison, streaming
+---
+
 # OpenAI Responses WebSocket 与四框架对比分析
 
 > **Related topics**: [[websocket-streaming-support]], [[streaming-comparison]]

@@ -1,3 +1,7 @@
+---
+tags: type-safety, message-parts, pydantic-ai, discriminator
+---
+
 # 强类型 Message Parts 设计 (Pydantic AI)
 
 > **Related topics**: [[streaming-tool-assembly-pydantic-ai]], [[async-streaming-first-class]]

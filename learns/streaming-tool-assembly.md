@@ -1,3 +1,7 @@
+---
+tags: streaming, tool-call, pydantic-ai, kosong
+---
+
 # 工具调用流式组装设计
 
 > **Related topics**: [[streaming-comparison]], [[llm-abstraction-comparison]], [[typed-message-parts-pydantic-ai]]

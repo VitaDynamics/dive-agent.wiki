@@ -1,3 +1,7 @@
+---
+tags: abstraction, comparison, architecture, kosong, pi-mono, republic, litai, pydantic-ai, langchain
+---
+
 # 五大 LLM 抽象层框架设计理念对比
 
 > **Related topics**: [[kosong]], [[republic]], [[litai]], [[pydantic-ai]], [[langchain]]

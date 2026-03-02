@@ -1,3 +1,7 @@
+---
+tags: error-handling, retry, resilience, pydantic-ai, langchain
+---
+
 # 结构化错误分类与自动重试设计
 
 > **Related topics**: [[pydantic-ai-agent-graph]], [[langchain-runnable]], [[llm-error-handling]]

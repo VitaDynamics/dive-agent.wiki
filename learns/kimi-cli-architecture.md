@@ -1,3 +1,7 @@
+---
+tags: architecture, kimi-cli, kosong, layering
+---
+
 # Kimi-CLI 架构深度分析
 
 > **Related topics**: [[kosong-package]], [[kaos-package]], [[wire-protocol]], [[agent-spec]], [[labor-market]]

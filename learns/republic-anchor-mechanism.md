@@ -1,3 +1,7 @@
+---
+tags: architecture, context-management, republic, anchor
+---
+
 # Republic Anchor 与上下文隔离机制
 
 > **Related topics**: [[republic-architecture]], [[session-history-management]]

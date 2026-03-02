@@ -1,3 +1,7 @@
+---
+tags: context-management, dual-mode, comparison, kosong, langchain, litai, pydantic-ai, republic
+---
+
 # LLM 框架上下文管理双模式设计研究
 
 ## 概述

@@ -1,3 +1,7 @@
+---
+tags: streaming, async, architecture, kosong
+---
+
 # Async Streaming 一等公民设计
 
 > **Related topics**: [[streaming-comparison]]

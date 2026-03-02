@@ -1,3 +1,7 @@
+---
+tags: streaming, websocket, comparison
+---
+
 # 五大框架 WebSocket 流式通讯支持性分析
 
 > **Related topics**: [[streaming-comparison]], [[llm-abstraction-comparison]]

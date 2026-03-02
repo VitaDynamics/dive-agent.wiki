@@ -1,3 +1,7 @@
+---
+tags: context-management, session-history, comparison, republic, tape
+---
+
 # 会话与历史管理机制对比 - Tape vs 其他设计
 
 > **Related topics**: [[llm-framework-comparison]], [[llm-abstraction-comparison]]

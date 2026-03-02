@@ -1,3 +1,7 @@
+---
+tags: streaming, comparison, architecture
+---
+
 # 五大框架流式消息处理深度对比
 
 > **Related topics**: [[llm-abstraction-comparison]], [[kosong]], [[republic]], [[litai]], [[pydantic-ai]], [[langchain]]

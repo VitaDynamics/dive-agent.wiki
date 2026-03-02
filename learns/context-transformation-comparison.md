@@ -1,3 +1,7 @@
+---
+tags: context-management, transformation, comparison, republic
+---
+
 # 上下文擦除与转换能力对比
 
 > **Related topics**: [[session-history-management]], [[republic-anchor-mechanism]]

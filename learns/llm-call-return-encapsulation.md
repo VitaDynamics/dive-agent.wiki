@@ -1,3 +1,7 @@
+---
+tags: abstraction, sdk, encapsulation, litai, republic, pydantic-ai, kosong
+---
+
 # LLM Call 和 Return 封装机制对比
 
 > **Related topics**: [[llm-framework-comparison]], [[llm-abstraction-comparison]]
