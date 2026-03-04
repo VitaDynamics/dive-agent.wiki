@@ -24,6 +24,7 @@
 
 #### architecture
 
+- [codex-llm-abstraction](./learns/harness/architecture/codex-llm-abstraction)
 - [kimi-cli-architecture](./learns/harness/architecture/kimi-cli-architecture)
 - [republic-anchor-mechanism](./learns/harness/architecture/republic-anchor-mechanism)
 
@@ -33,6 +34,7 @@
 
 #### context-management
 
+- [codex-context-management](./learns/harness/context-management/codex-context-management)
 - [context-management-dual-mode](./learns/harness/context-management/context-management-dual-mode)
 - [context-transformation-comparison](./learns/harness/context-management/context-transformation-comparison)
 - [session-history-management](./learns/harness/context-management/session-history-management)
@@ -53,6 +55,7 @@
 #### streaming
 
 - [async-streaming-first-class](./learns/harness/streaming/async-streaming-first-class)
+- [codex-streaming](./learns/harness/streaming/codex-streaming)
 - [realtime-voice-agentscope](./learns/harness/streaming/realtime-voice-agentscope)
 - [streaming-comparison](./learns/harness/streaming/streaming-comparison)
 - [streaming-tool-assembly](./learns/harness/streaming/streaming-tool-assembly)
@@ -77,4 +80,4 @@
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
 
 ---
-*最后同步：2026-03-02 11:59:12 UTC*
+*最后同步：2026-03-04 07:00:02 UTC*
