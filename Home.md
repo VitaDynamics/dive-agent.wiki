@@ -7,6 +7,7 @@
 
 ### evaluation
 
+- [android-bench-architecture](./learns/evaluation/android-bench-architecture)
 - [opik-bloom-integration](./learns/evaluation/opik-bloom-integration)
 
 #### seed-driven-evaluation
@@ -81,4 +82,4 @@
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
 
 ---
-*最后同步：2026-03-06 03:02:02 UTC*
+*最后同步：2026-03-07 02:53:11 UTC*

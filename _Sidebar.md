@@ -5,6 +5,7 @@
 ### 学习笔记
 
 **evaluation**
+- [android-bench-architecture](./learns/evaluation/android-bench-architecture)
 - [opik-bloom-integration](./learns/evaluation/opik-bloom-integration)
   **seed-driven-evaluation**
   - [bloom-behavioral-evaluation](./learns/evaluation/seed-driven-evaluation/bloom-behavioral-evaluation)
