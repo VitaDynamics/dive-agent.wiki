@@ -9,6 +9,7 @@
 
 - [android-bench-architecture](./learns/evaluation/android-bench-architecture)
 - [opik-bloom-integration](./learns/evaluation/opik-bloom-integration)
+- [production-trace-eval-langfuse](./learns/evaluation/production-trace-eval-langfuse)
 
 #### seed-driven-evaluation
 
@@ -78,9 +79,10 @@
 
 ## 最佳实践
 
+- [agent-evaluation-best-practices](./best-choices/agent-evaluation-best-practices)
 - [emotion-motion-system-design](./best-choices/emotion-motion-system-design)
 - [llm-error-handling-design](./best-choices/llm-error-handling-design)
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
 
 ---
-*最后同步：2026-03-10 05:53:41 UTC*
+*最后同步：2026-03-10 08:55:11 UTC*

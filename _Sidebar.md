@@ -7,6 +7,7 @@
 **evaluation**
 - [android-bench-architecture](./learns/evaluation/android-bench-architecture)
 - [opik-bloom-integration](./learns/evaluation/opik-bloom-integration)
+- [production-trace-eval-langfuse](./learns/evaluation/production-trace-eval-langfuse)
   **seed-driven-evaluation**
   - [bloom-behavioral-evaluation](./learns/evaluation/seed-driven-evaluation/bloom-behavioral-evaluation)
 **harness**
@@ -50,6 +51,7 @@
 
 ### 最佳实践
 
+- [agent-evaluation-best-practices](./best-choices/agent-evaluation-best-practices)
 - [emotion-motion-system-design](./best-choices/emotion-motion-system-design)
 - [llm-error-handling-design](./best-choices/llm-error-handling-design)
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
