@@ -54,4 +54,5 @@
 - [agent-evaluation-best-practices](./best-choices/agent-evaluation-best-practices)
 - [emotion-motion-system-design](./best-choices/emotion-motion-system-design)
 - [llm-error-handling-design](./best-choices/llm-error-handling-design)
+- [rust-actor-runtime-for-agent-harness](./best-choices/rust-actor-runtime-for-agent-harness)
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
