@@ -18,6 +18,7 @@
   - [codex-llm-abstraction](./learns/harness/architecture/codex-llm-abstraction)
   - [kimi-cli-architecture](./learns/harness/architecture/kimi-cli-architecture)
   - [nanoclaw-architecture](./learns/harness/architecture/nanoclaw-architecture)
+  - [openclaw-opik-observability-plugin](./learns/harness/architecture/openclaw-opik-observability-plugin)
   - [republic-anchor-mechanism](./learns/harness/architecture/republic-anchor-mechanism)
   **concurrency**
   - [state-snapshot-concurrency](./learns/harness/concurrency/state-snapshot-concurrency)

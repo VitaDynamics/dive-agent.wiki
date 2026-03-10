@@ -28,6 +28,7 @@
 - [codex-llm-abstraction](./learns/harness/architecture/codex-llm-abstraction)
 - [kimi-cli-architecture](./learns/harness/architecture/kimi-cli-architecture)
 - [nanoclaw-architecture](./learns/harness/architecture/nanoclaw-architecture)
+- [openclaw-opik-observability-plugin](./learns/harness/architecture/openclaw-opik-observability-plugin)
 - [republic-anchor-mechanism](./learns/harness/architecture/republic-anchor-mechanism)
 
 #### concurrency
@@ -82,4 +83,4 @@
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
 
 ---
-*最后同步：2026-03-07 02:53:11 UTC*
+*最后同步：2026-03-10 05:53:41 UTC*
