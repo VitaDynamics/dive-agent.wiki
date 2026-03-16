@@ -53,6 +53,7 @@
 
 #### robotics
 
+- [dimensional-os-architecture](./learns/harness/robotics/dimensional-os-architecture)
 - [emotion-system-design](./learns/harness/robotics/emotion-system-design)
 - [layered-motion-system](./learns/harness/robotics/layered-motion-system)
 
@@ -86,4 +87,4 @@
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
 
 ---
-*最后同步：2026-03-10 08:55:51 UTC*
+*最后同步：2026-03-16 02:32:01 UTC*

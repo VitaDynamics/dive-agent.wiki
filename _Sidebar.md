@@ -33,6 +33,7 @@
   **middleware**
   - [middleware-callback-system](./learns/harness/middleware/middleware-callback-system)
   **robotics**
+  - [dimensional-os-architecture](./learns/harness/robotics/dimensional-os-architecture)
   - [emotion-system-design](./learns/harness/robotics/emotion-system-design)
   - [layered-motion-system](./learns/harness/robotics/layered-motion-system)
   **streaming**
