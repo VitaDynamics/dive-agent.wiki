@@ -17,6 +17,7 @@
 
 ### harness
 
+- [slate-architecture](./learns/harness/slate-architecture)
 
 #### abstractions
 
@@ -87,4 +88,4 @@
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
 
 ---
-*最后同步：2026-03-16 02:32:01 UTC*
+*最后同步：2026-03-16 03:22:41 UTC*

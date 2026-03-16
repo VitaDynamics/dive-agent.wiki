@@ -11,6 +11,7 @@
   **seed-driven-evaluation**
   - [bloom-behavioral-evaluation](./learns/evaluation/seed-driven-evaluation/bloom-behavioral-evaluation)
 **harness**
+- [slate-architecture](./learns/harness/slate-architecture)
   **abstractions**
   - [llm-abstraction-comparison](./learns/harness/abstractions/llm-abstraction-comparison)
   - [llm-call-return-encapsulation](./learns/harness/abstractions/llm-call-return-encapsulation)
