@@ -62,6 +62,8 @@
 
 - [async-streaming-first-class](./learns/harness/streaming/async-streaming-first-class)
 - [codex-streaming](./learns/harness/streaming/codex-streaming)
+- [livekit-agents-duplex-pipeline](./learns/harness/streaming/livekit-agents-duplex-pipeline)
+- [livekit-agents-preflight-flushsentinel](./learns/harness/streaming/livekit-agents-preflight-flushsentinel)
 - [realtime-voice-agentscope](./learns/harness/streaming/realtime-voice-agentscope)
 - [streaming-comparison](./learns/harness/streaming/streaming-comparison)
 - [streaming-tool-assembly](./learns/harness/streaming/streaming-tool-assembly)
@@ -79,6 +81,10 @@
 
 - [agentscope-realtime-vs-kosong](./learns/streaming/agentscope-realtime-vs-kosong)
 
+### vad
+
+- [livekit-vad-architecture](./learns/vad/livekit-vad-architecture)
+
 ## 最佳实践
 
 - [agent-evaluation-best-practices](./best-choices/agent-evaluation-best-practices)
@@ -88,4 +94,4 @@
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
 
 ---
-*最后同步：2026-03-16 03:22:41 UTC*
+*最后同步：2026-03-21 08:53:51 UTC*

@@ -40,6 +40,8 @@
   **streaming**
   - [async-streaming-first-class](./learns/harness/streaming/async-streaming-first-class)
   - [codex-streaming](./learns/harness/streaming/codex-streaming)
+  - [livekit-agents-duplex-pipeline](./learns/harness/streaming/livekit-agents-duplex-pipeline)
+  - [livekit-agents-preflight-flushsentinel](./learns/harness/streaming/livekit-agents-preflight-flushsentinel)
   - [realtime-voice-agentscope](./learns/harness/streaming/realtime-voice-agentscope)
   - [streaming-comparison](./learns/harness/streaming/streaming-comparison)
   - [streaming-tool-assembly](./learns/harness/streaming/streaming-tool-assembly)
@@ -50,6 +52,8 @@
   - [openai-websocket-comparison](./learns/harness/websocket/openai-websocket-comparison)
 **streaming**
 - [agentscope-realtime-vs-kosong](./learns/streaming/agentscope-realtime-vs-kosong)
+**vad**
+- [livekit-vad-architecture](./learns/vad/livekit-vad-architecture)
 
 ### 最佳实践
 
