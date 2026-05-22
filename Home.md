@@ -17,6 +17,7 @@
 
 ### harness
 
+- [livekit-agents-architecture](./learns/harness/livekit-agents-architecture)
 - [slate-architecture](./learns/harness/slate-architecture)
 
 #### abstractions
@@ -94,4 +95,4 @@
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
 
 ---
-*最后同步：2026-03-21 08:53:51 UTC*
+*最后同步：2026-05-22 17:06:37 UTC*
