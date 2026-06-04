@@ -5,7 +5,10 @@
 ### 学习笔记
 
 **agent**
+- [hook-system-comparison](./learns/agent/hook-system-comparison)
+- [langchain-callback-system](./learns/agent/langchain-callback-system)
 - [langchain-middleware-vs-pi](./learns/agent/langchain-middleware-vs-pi)
+- [pi-hook-react-loop-architecture](./learns/agent/pi-hook-react-loop-architecture)
 **evaluation**
 - [android-bench-architecture](./learns/evaluation/android-bench-architecture)
 - [opik-bloom-integration](./learns/evaluation/opik-bloom-integration)

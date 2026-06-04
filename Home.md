@@ -7,7 +7,10 @@
 
 ### agent
 
+- [hook-system-comparison](./learns/agent/hook-system-comparison)
+- [langchain-callback-system](./learns/agent/langchain-callback-system)
 - [langchain-middleware-vs-pi](./learns/agent/langchain-middleware-vs-pi)
+- [pi-hook-react-loop-architecture](./learns/agent/pi-hook-react-loop-architecture)
 
 ### evaluation
 
@@ -106,4 +109,4 @@
 - [streaming-pull-debounced-push-design](./best-choices/streaming-pull-debounced-push-design)
 
 ---
-*最后同步：2026-06-04 08:19:58 UTC*
+*最后同步：2026-06-04 10:46:40 UTC*
